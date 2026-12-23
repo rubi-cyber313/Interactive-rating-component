@@ -67,7 +67,7 @@ body {
     margin: 1.5rem 0;
     padding: 0;
 }
-.legend{
+legend{
     position: absolute; 
     width: 0.0625rem;
     height: 0.0625rem;
