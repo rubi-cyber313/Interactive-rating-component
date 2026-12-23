@@ -29,7 +29,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [GitHub Repository](https://github.com/rubi-cyber313/interactive-rating-component)
-- Live Site URL: [Live Demo](https://rubi-cyber313.github.io/interactive-rating-component/)
+- Live Site URL: [Live Demo](https://rubi-cyber313.github.io/Interactive-rating-component/)
 
 ## My process
 
